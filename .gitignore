@@ -1,0 +1,37 @@
+# Python bytecode / extensions
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Secrets / auth tokens
+credentials.json
+token.json
+token_drive.json
+
+# Project-generated data
+data/vector_store/
+data/metrics/
+
+# Test / coverage / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+.coverage
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+numpy
+pydantic
+pydantic-settings
+python-dotenv
+requests
+beautifulsoup4
+pypdf
+google-api-python-client
+google-auth
+google-auth-oauthlib
+pytest

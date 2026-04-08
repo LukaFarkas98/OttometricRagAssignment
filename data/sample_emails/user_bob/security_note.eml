@@ -1,0 +1,13 @@
+From: security@company.com
+To: bob@company.com
+Subject: API security review
+Date: Thu, 13 Mar 2025 10:10:00 +0000
+Message-ID: <sec-2@company.com>
+Content-Type: text/plain; charset="utf-8"
+
+Team,
+
+API integration passed the first security review.
+We still need to rotate staging keys and enforce strict token expiry.
+
+Security Team

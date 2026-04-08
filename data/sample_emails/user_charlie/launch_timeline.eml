@@ -1,0 +1,15 @@
+From: product_ops@company.com
+To: charlie@company.com
+Subject: Revised launch timeline for mobile rollout
+Date: Wed, 12 Mar 2025 10:15:00 +0000
+Message-ID: <charlie-launch-1@company.com>
+Content-Type: text/plain; charset="utf-8"
+
+Hi Charlie,
+
+We moved the public mobile rollout to July 8 after QA found crash issues on Android 13.
+Internal dogfood remains scheduled for June 20.
+Please confirm marketing assets are frozen by June 30.
+
+Thanks,
+Product Ops

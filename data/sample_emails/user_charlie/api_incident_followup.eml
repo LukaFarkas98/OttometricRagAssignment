@@ -1,0 +1,14 @@
+From: infra@company.com
+To: charlie@company.com
+Subject: Follow-up on API latency incident
+Date: Fri, 14 Mar 2025 07:40:00 +0000
+Message-ID: <charlie-api-1@company.com>
+Content-Type: text/plain; charset="utf-8"
+
+Hello Charlie,
+
+Yesterday's latency spike was caused by an exhausted connection pool in the billing service.
+Mitigation is live: increased pool size and added request timeouts.
+Permanent fix and postmortem review are scheduled for Monday at 11:00 UTC.
+
+Infra On-Call
